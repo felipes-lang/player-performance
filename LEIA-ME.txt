@@ -1,0 +1,17 @@
+PLAYER PERFORMANCE — PACOTE PWA
+
+Conteúdo:
+- index.html: versão 1.5 recuperada e preparada para instalação
+- manifest.webmanifest: identidade e modo de exibição do app
+- sw.js: cache básico para abrir offline após a primeira visita
+- icons/: ícones do aplicativo
+
+PUBLICAÇÃO NECESSÁRIA
+O PWA precisa ser publicado em um endereço HTTPS para que o Android/Chrome permita instalar e usar o Service Worker. Este ZIP ainda não está hospedado.
+
+Depois de publicar, abra o endereço no Chrome do Android e use o menu ⋮ > Instalar app (ou Adicionar à tela inicial, conforme aparecer).
+
+OBSERVAÇÃO SOBRE DADOS
+O app salva registros no armazenamento local do navegador (localStorage). O armazenamento usado ao abrir um HTML local pode não ser o mesmo da versão hospedada/instalada. Antes de migrar, exporte um backup dentro do app, se já houver registros importantes.
+
+O Coach da versão 1.5 é local, baseado em respostas e regras programadas; não é uma IA generativa conectada à internet.
